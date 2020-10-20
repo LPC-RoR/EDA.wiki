@@ -65,7 +65,7 @@ Los papers relacionados con el Estado del Arte están repartidos en diversos rep
 * Una vez procesados los repositorios, debemos clasificar. Para ello debemos contar con una plataforma que nos presente, uno a uno los papers procesados y nos entregue las opciones para clasificar. En cada paper, debemos especificar lo siguiente:
 
 1. si son atingentes al Estado del Arte que trabajamos o no. NO debemos borrar los registros de los papers no atingentes, debemos marcarlos como _no aplica_, como es probable que en futuro procesos me aparezca nuevamente porque es alcanzable por los términos que uso para buscar. Será bueno que inmediatamente sea reconocido y descartado de los papers a clasificar.
-2. si la clasificación la realicé leyendo completo el paper, con la lectura del _abstract_ o con la lectura del título solamente.
+2. si la clasificación la realicé leyendo el paper completo, con la lectura del _abstract_ o con la lectura del título solamente.
 3. en los papers seleccionados, la plataforma nos permitirá clasificarlo definiendo cuales de las afirmaciones que definí respalda. Si aporta con una afirmación nueva, me permitirá de finirla y relacionarlo.
 4. en el mismo proceso anterior podré clasificar el paper metodológicamente.
 
