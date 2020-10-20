@@ -1,4 +1,4 @@
-## EDA (Estado del Arte)
+## EDA
 
 Si imaginamos el Modelo de Datos de una base de datos que contienen todas las publicaciones científicas sería como el siguiente:
 
