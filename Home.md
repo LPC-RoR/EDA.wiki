@@ -40,6 +40,7 @@ Todo _paper_ ocurre en un lugar específico del conocimiento, lo que comúnmente
 Si consideramos que una disciplina en particular tiene muchos frentes de investigación, que los _papers_ relativos a uno cualquiera de ellos están repartidos en repositorios que no conversan entre sí (muchos de ellos con un costo asociado), que los métodos de búsqueda en dichos repositorios otorgan distinta relevancia a los _términos_ que usamos para orientar nuestra búsqueda en ellos, que entre ellos hay diferencias editoriales y que en algunas disciplinas el volumen de información excede la capacidad de una persona, incluso la de un grupo de personas, es fácil concluir que se trata de un ejercicio que afecta significativamente la productividad y que incluso puede llegar a constituir un obstáculo, una barrera de acceso para abordar ciertos temas.
 
 Es en este tipo de problemas donde el mundo colaborativo logra sus aportes más significativos. Miremos que modelo podríamos proponer:
+
 ![EDA](https://github.com/LPC-RoR/EDA/blob/main/eda.jpeg)
 
 ¿Qué es un Estado del Arte?
@@ -53,7 +54,7 @@ En términos de datos, podríamos decir que un _Estado del Arte_ si bien está d
 Complementariamente, un paper puede ser un aporte en sentido metodológico, es decir, su contribución no ocurre en cuanto a lo _que se puede decir_ del problema central, sino respecto a las herramientas y métodos con los que puede ser abordado el problema.
 
 1. Nuestro primer paso sería entonces, bautizar nuestro Estado del arte con un nombre que contextualice adecuadamente el lugar donde ocurre. Es probable que este nombre ya esté definido por la comunidad.
-1. Luego debemos caracterizarlo con definiendo las _afirmaciones_ sobre las cuales estamos trabajando.
+1. Luego debemos caracterizarlo definiendo las _afirmaciones_ sobre las cuales estamos trabajando.
 1. Finalmente, debemos caracterizar las metodologías con las cuales se trabaja dicho frente.
 
 Ahora, como alimentamos un Estado del Arte.
