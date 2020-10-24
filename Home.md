@@ -1,4 +1,5 @@
 _(puede que los términos usados en algunas identidades deban ser corregidos)_
+Los modelos presentados son del tipo ER (entidad-relación), si alguien no está familiarizado con ellos puede revisar el siguiente link: [Modelos Entidad-Relación](https://github.com/LPC-RoR/EDA/wiki/ER-:-Diagramas-Entidad---Relaci%C3%B3n)
 
 ## Repositorio de publicaciones científicas
 
