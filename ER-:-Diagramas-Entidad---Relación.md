@@ -1,0 +1,20 @@
+Las Bases de Datos relacionales, se modelan en en modelos ER (entidad-relación)
+
+Un ejemplo de **entidad** es por ejemplo: un _paper_. Las **entidades** tienen **atributos**. La **entidad** es la que le da nombre a la tabla y los **atributos** son los campos de la tabla.
+
+Los atributos de la entidad **paper** son por ejemplo **fecha de publicación**, **Titulo**, etc. Alguno habrá pensado que un atributo obvio es **autor**, pero hay dos razones para pensar esto con más detenimiento.
+
+1. es probable que quiera almacenar información de los autores más detallada y es ineficiente almacenar información del **autor** en cada **paper**, esto último me hace pensar que sería bueno tener una tabla aparte con la información del autor.
+
+1. un **paper** puede tener más de un autor y muy probablemente un **autor** tendrá más de un **paper**, también es ineficiente almacenar información de todos los **paper** en el registro de un **autor**
+
+Lo anterior me lleva al siguiente problema: cómo **relacionar** información de una tabla de **autores** con la información de una tabla de **papers** de tal forma que al seleccionar un **autor** en particular, se pueda acceder a todos sus **papers* y en sentido contrario, al estar parado en un **paper** en particular, poder acceder a la información de todos sus autores.
+
+La **relación** descrita en el problema anterior se llama **muchos a muchos**, como una forma de resumir que _un paper puede estar relacionado con muchos autores y un autor puede estar relacionado con muchos papers_.
+
+Hay relaciones mas simples que esa: **relación uno a uno**, **relación uno a muchos**
+
+Un ejemplo de relación **uno a uno** es frecuentemente la relación entre la tabla de **empleados** de una empresa y la tablas de **usuarios** de su sistema de gestión, _cada empleado tiene solo una cuenta de usuario en el sistema_. Un ejemplo de relación **uno a muchos** es por ejemple la relación entre la tabla **empresa** y la tabla **sucursales**
+
+Todo esto se modela de la siguiente forma:
+
