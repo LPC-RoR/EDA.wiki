@@ -21,7 +21,7 @@ Los aspectos que no están cubiertos en este modelo son:
 
 Los **Datos** no son sólo los datos. Si lo que se desea es garantizar que los resultados se puedan reproducir en otro lugar. Los datos deben ir acompañados de _Consideraciones Metodológicas y Técnicas_. Aspectos como el muestreo, la preparación de las muestras, los instrumentos utilizados para medir, herramientas estadísticas y otros aspectos específicos pueden ser relevantes para cumplir con un estándar adecuado.
 
-No tiene sentido asumir que los datos pudieran ser utilizados para otros fines por otros investigadores, razón por la cual tampoco tiene sentido suponer que cada investigador alimenta un modelo de datos que pudiera consultar en algún minuto con otro propósito. Es decir que cada set de datos es útil sólo en el contexto de la publicación específica.
+No tiene sentido asumir que los datos pudieran ser utilizados para otros fines por otros investigadores, razón por la cual tampoco tiene sentido suponer que cada investigador alimenta un modelo de datos que pudiera consultar en algún minuto con otro propósito. En consecuencia cada set de datos es útil sólo en el contexto de la publicación específica.
 
 Nuestra propuesta preliminar para un registro adecuado de datos es la siguiente:
 
