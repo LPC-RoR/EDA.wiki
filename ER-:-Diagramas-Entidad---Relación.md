@@ -14,6 +14,8 @@ La **relación** descrita en el problema anterior se llama **muchos a muchos**, 
 
 ![Modelo Paper Autor Investigador](https://github.com/LPC-RoR/EDA/blob/main/ER-Paper-autor-investigador.jpeg)
 
+En la figura anterior se modela esta relación. En el caso de las relaciones muchos a muchos se requiere de una tabla adicional llamada _tabla join_ que se ocupa para registra _que investigadores son los que escribieron un determinado paper_ o, en sentido contrario, _que papers han sido escritos por un determinado autor_. En este caso esta tabla es la tabla **Autor**
+
 Hay relaciones mas simples que esa: **relación uno a uno**, **relación uno a muchos**
 
 Un ejemplo de relación **uno a uno** es frecuentemente la relación entre la tabla de **empleados** de una empresa y la tablas de **usuarios** de su sistema de gestión, _cada empleado tiene solo una cuenta de usuario en el sistema_. Un ejemplo de relación **uno a muchos** es por ejemple la relación entre la tabla **empresa** y la tabla **sucursales**
