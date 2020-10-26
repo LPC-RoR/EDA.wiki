@@ -20,5 +20,6 @@ Hay relaciones mas simples que esa: **relación uno a uno**, **relación uno a m
 
 Un ejemplo de relación **uno a uno** es frecuentemente la relación entre la tabla de **empleados** de una empresa y la tablas de **usuarios** de su sistema de gestión, _cada empleado tiene solo una cuenta de usuario en el sistema_. Un ejemplo de relación **uno a muchos** es por ejemple la relación entre la tabla **empresa** y la tabla **sucursales**
 
-![Relaciones](https://github.com/LPC-RoR/EDA/blob/main/Relaciones.jepg)
+![Relaciones](https://github.com/LPC-RoR/EDA/blob/main/relaciones.jpeg)
 
+Y esta es la forma en que se modelan esta relaciones.
