@@ -12,6 +12,8 @@ Lo anterior me lleva al siguiente problema: cómo **relacionar** información de
 
 La **relación** descrita en el problema anterior se llama **muchos a muchos**, como una forma de resumir que _un paper puede estar relacionado con muchos autores y un autor puede estar relacionado con muchos papers_.
 
+![Modelo Paper Autor Investigador](https://github.com/LPC-RoR/EDA/blob/main/ER-Paper-autor-investigador.jpeg)
+
 Hay relaciones mas simples que esa: **relación uno a uno**, **relación uno a muchos**
 
 Un ejemplo de relación **uno a uno** es frecuentemente la relación entre la tabla de **empleados** de una empresa y la tablas de **usuarios** de su sistema de gestión, _cada empleado tiene solo una cuenta de usuario en el sistema_. Un ejemplo de relación **uno a muchos** es por ejemple la relación entre la tabla **empresa** y la tabla **sucursales**
