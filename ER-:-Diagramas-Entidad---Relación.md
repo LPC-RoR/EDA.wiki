@@ -1,8 +1,8 @@
-Las Bases de Datos relacionales, se modelan en en modelos ER (entidad-relación)
+Las Bases de Datos relacionales, se modelan en modelos ER (entidad-relación)
 
-Un ejemplo de **entidad** es por ejemplo: un _paper_. Las **entidades** tienen **atributos**. La **entidad** es la que le da nombre a la tabla y los **atributos** son los campos de la tabla.
+Un ejemplo de **entidad** es por ejemplo: un _paper_ (entendido como publicación científica). Las **entidades** tienen **atributos** y se diferencian que la **entidad** es la que le da nombre a la tabla y los **atributos** son los campos de la tabla.
 
-Los atributos de la entidad **paper** son por ejemplo **fecha de publicación**, **Titulo**, etc. Alguno habrá pensado que un atributo obvio es **autor**, pero hay dos razones para pensar esto con más detenimiento.
+Los atributos de la entidad **paper** son por ejemplo **fecha de publicación**, **titulo**, etc. Alguno habrá pensado que un atributo obvio es **autor**, pero hay dos razones para pensar esto con más detenimiento.
 
 1. es probable que quiera almacenar información de los autores más detallada y es ineficiente almacenar información del **autor** en cada **paper**, esto último me hace pensar que sería bueno tener una tabla aparte con la información del autor.
 
