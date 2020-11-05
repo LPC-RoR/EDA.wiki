@@ -15,7 +15,7 @@ Modelo:
 
 La primera observación obvia desde el modelo es la necesidad de establecer en él niveles de agregación por ejemplo: partiendo de un **arthropod** podemos acceder a **bee** y **bumblebee** que son dos tipos de ellos. O por ejemplo los niveles de agregación **urban areas** -> **urban green spaces** -> **gardens**. Nuestra aplicación debe poder construir estos niveles de agregación en la medida que se realiza el trabajo de clasificación.
 
-### aspectos distinguibles}
+### aspectos distinguibles
 
 Actúa como una relación débil, se trata de propiedades o aspectos que son distinguibles en una entidad y que son susceptibles de ser medidos, observados, comparados, etc. Evité premeditadamente la palabra propiedad, porque no se trata sólo de propiedades. Por ejemplo, **floral preference** es un aspecto distinguible de **bee** o de **arthropod**, más bien de una comunidad de ellos, pero no una propiedad de alguna de ellas en particular. Es difícil que **floral preference** sea tratado como una entidad en un paper específico, pero hay otros donde esto sí puede ocurrir. Por ejemplo con la entidad **healthy, blossoming communities** En este caso es tratado como un concepto, es decir una entidad, pero es probable que en otro, por ejemplo uno que se pregunte que debe satisfacer una comunidad para recibir esta denominación, pueda ser tratada como aspecto distinguible. Tratándose de una publicación científica la diferencia entre uno nace de un criterio práctico, aquellas entidades o conceptos que se medirán, evaluarán, compararán o describirán en base a datos deben ser tratados como aspectos distinguibles. Todo lo demás es una entidad.
 
