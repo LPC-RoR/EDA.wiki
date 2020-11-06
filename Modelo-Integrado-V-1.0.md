@@ -83,8 +83,8 @@ rails g scaffold Departamento departamento institucion_id:integer:index
 rails g scaffold Investigador investigador:string:index orcid email departamento_id:integer:index
 rails g scaffold Registro doi:index institucion_id:integer:index
 rails g scaffold Idioma idioma
-rails g scaffold Revista revista
-rails g scaffold Publicacion titulo annio:integer paginas link abstract idioma_id:integer:index registro_id:integer:index revista_id:integer:index
+rails g scaffold Revista revista idioma_id:integer:index
+rails g scaffold Publicacion titulo annio:integer paginas link abstract registro_id:integer:index revista_id:integer:index
 rails g scaffold Texto texto calificacion publicacion_id
 rails g scaffold Autor publicacion_id:integer:index investigador_id:integer:index
 rails g scaffold Repositorio repositorio
