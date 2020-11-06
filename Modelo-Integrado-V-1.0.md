@@ -12,54 +12,67 @@
   <tr>
     <td>Institucion</td>
     <td>Entidad</td>
+    <td>SI</td>
   </tr>
   <tr>
     <td>Departamento</td>
     <td>Entidad</td>
+    <td>NO</td>
   </tr>
   <tr>
     <td>Investigador</td>
     <td>Entidad</td>
+    <td>SI</td>
   </tr>
   <tr>
     <td>Registro</td>
     <td>Entidad</td>
+    <td>NO</td>
   </tr>
   <tr>
     <td>Publicacion</td>
     <td>Entidad</td>
+    <td>SI</td>
   </tr>
   <tr>
     <td>Cita</td>
     <td>Entidad</td>
+    <td>plural</td>
   </tr>
   <tr>
     <td>Autor</td>
     <td>Relacion</td>
+    <td>SI</td>
   </tr>
   <tr>
     <td>Repositorio</td>
     <td>Entidad</td>
+    <td>NO</td>
   </tr>
   <tr>
     <td>Origen</td>
     <td>Relacion</td>
+    <td>SI</td>
   </tr>
   <tr>
     <td>Agregacion</td>
     <td>Relacion</td>
+    <td>SI</td>
   </tr>
   <tr>
     <td>Concepto</td>
     <td>Entidad</td>
+    <td>NO</td>
   </tr>
   <tr>
     <td>Referencia</td>
     <td>Relacion</td>
+    <td>plural</td>
   </tr>
   <tr>
     <td>Metodología</td>
     <td>Entidad</td>
+    <td>plural</td>
   </tr>
 </tbody
 </table>
