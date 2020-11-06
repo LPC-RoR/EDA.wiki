@@ -1,3 +1,5 @@
+![Modelo Integrado](https://github.com/LPC-RoR/EDA/blob/main/Modelo%20Integrado.jpeg)
+
 ```
 rails g scaffold Elemento elemento:string:index
 rails g scaffold Publicacion titulo doi revista_id annio:integer paginas idioma_id link abstract
