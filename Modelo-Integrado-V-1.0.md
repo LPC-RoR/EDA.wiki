@@ -35,9 +35,9 @@
     <td>SI</td>
   </tr>
   <tr>
-    <td>Cita</td>
+    <td>Texto</td>
     <td>Entidad</td>
-    <td>plural</td>
+    <td>NO</td>
   </tr>
   <tr>
     <td>Autor</td>
@@ -78,10 +78,18 @@
 </table>
 
 ```
-rails g scaffold Elemento elemento:string:index
-rails g scaffold Publicacion titulo doi revista_id annio:integer paginas idioma_id link abstract
-rails g scaffold Revista nombre link
-rails g scaffold Investigador nombre:string:index orcid link
-rails g scaffold Autor publicacion_id investigador_id
+rails g scaffold Institucion institucion
+rails g scaffold Departamento departamento institucion_id:integer:index
+rails g scaffold Investigador investigador:string:index orcid email departamento_id:integer:index
+rails g scaffold Registro doi:index institucion_id:integer:index
 rails g scaffold Idioma idioma
-rails g scaffold Cita cita calificacion publicacion_id
+rails g scaffold Revista revista
+rails g scaffold Publicacion titulo annio:integer paginas link abstract idioma_id:integer:index registro_id:integer:index revista_id:integer:index
+rails g scaffold Texto texto calificacion publicacion_id
+rails g scaffold Autor publicacion_id:integer:index investigador_id:integer:index
+rails g scaffold Repositorio repositorio
+rails g scaffold Origen repositorio_id:integer:index publicacion_id:integer:index
+rails g scaffold Concepto concepto:string:index
+rails g scaffold Agregacion categoria_id:integer:index concepto_id:integer:index
+rails g scaffold Referencia concepto_id:integer:index publicacion_id:integer:index
+```
