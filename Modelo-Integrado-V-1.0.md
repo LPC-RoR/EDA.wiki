@@ -30,6 +30,16 @@
     <td>NO</td>
   </tr>
   <tr>
+    <td>Idioma</td>
+    <td>Entidad</td>
+    <td>NO</td>
+  </tr>
+  <tr>
+    <td>Revista</td>
+    <td>Entidad</td>
+    <td>plural</td>
+  </tr>
+  <tr>
     <td>Publicacion</td>
     <td>Entidad</td>
     <td>SI</td>
