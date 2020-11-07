@@ -1,3 +1,9 @@
+Este modelo _preliminar_ pone el foco en los datos necesarios para la _carga y clasificación de publicaciones_ NO considera:
+
+* Un modelo de `usuario`. La pregunta principal en este punto es definir qué información será privada de un usuario y cual pública. Como primera intuición se nos aparece como norma que TODA la información sea pública. Pero hay puntos que analizar.
+
+* Un modelo colaborativo. Básicamente diseñar un ambiente de usuarios distribuido y herramientas para el trabajo colaborativo.
+
 ![Modelo Integrado](https://github.com/LPC-RoR/EDA/blob/main/Modelo%20Integrado.jpeg)
 
 <table>
@@ -6,6 +12,7 @@
     <th>Modelo</th>
     <th>Tipo</th>
     <th>Inflexion</th>
+    <th>Usuario</th>
   </tr>
 </thead>
 <tbody>
@@ -13,76 +20,91 @@
     <td>Institucion</td>
     <td>Entidad</td>
     <td>SI</td>
+    <td>público</td>
   </tr>
   <tr>
     <td>Departamento</td>
     <td>Entidad</td>
     <td>NO</td>
+    <td>público</td>
   </tr>
   <tr>
     <td>Investigador</td>
     <td>Entidad</td>
     <td>SI</td>
+    <td>público</td>
   </tr>
   <tr>
     <td>Registro</td>
     <td>Entidad</td>
     <td>NO</td>
+    <td>público/privado (publicación en preparación)</td>
   </tr>
   <tr>
     <td>Idioma</td>
     <td>Entidad</td>
     <td>NO</td>
+    <td>público</td>
   </tr>
   <tr>
     <td>Revista</td>
     <td>Entidad</td>
     <td>plural</td>
+    <td>público</td>
   </tr>
   <tr>
     <td>Publicacion</td>
     <td>Entidad</td>
     <td>SI</td>
+    <td>público/privado (publicación en preparación)</td>
   </tr>
   <tr>
     <td>Texto</td>
     <td>Entidad</td>
     <td>NO</td>
+    <td>privado{investigador, equipos}</td>
   </tr>
   <tr>
     <td>Autor</td>
     <td>Relacion</td>
     <td>SI</td>
+    <td>público</td>
   </tr>
   <tr>
     <td>Repositorio</td>
     <td>Entidad</td>
     <td>NO</td>
+    <td>privado{investigador, equipos}</td>
   </tr>
   <tr>
     <td>Origen</td>
     <td>Relacion</td>
     <td>SI</td>
+    <td>privado{investigador, equipos}</td>
   </tr>
   <tr>
     <td>Agregacion</td>
     <td>Relacion</td>
     <td>SI</td>
+    <td>público</td>
   </tr>
   <tr>
     <td>Concepto</td>
     <td>Entidad</td>
     <td>NO</td>
+    <td>público</td>
   </tr>
   <tr>
     <td>Referencia</td>
     <td>Relacion</td>
     <td>plural</td>
+    <td>público</td>
   </tr>
   <tr>
     <td>Metodología</td>
     <td>Entidad</td>
     <td>plural</td>
+    <td>privado{investigador, equipos}</td>
   </tr>
 </tbody
 </table>
