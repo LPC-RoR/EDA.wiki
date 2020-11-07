@@ -102,4 +102,5 @@ rails g scaffold Origen repositorio_id:integer:index publicacion_id:integer:inde
 rails g scaffold Concepto concepto:string:index
 rails g scaffold Agregacion categoria_id:integer:index concepto_id:integer:index
 rails g scaffold Referencia concepto_id:integer:index publicacion_id:integer:index
+rails g scaffold Metodologia metodologia publicacion_id:integer:index
 ```
