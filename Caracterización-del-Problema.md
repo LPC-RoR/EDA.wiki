@@ -30,3 +30,25 @@ Por otro lado, dada la naturaleza del resultado de la búsqueda, resulta muy dif
 Por último lo que me parece más grave, el trabajo realizado para construir un "Estado del Arte" previo a una publicación, no se conserva como un recurso que pueda solo actualizarse en el tiempo, obligando al investigador a re-procesar muchas de las publicaciones muchas veces, cada vez que necesita construir un Estado de Arte.
 
 Todas estas complicaciones nos hacen pensar que "quizá" un buscador de índice invertido no sea la mejor solución para manejar una colección de publicaciones científicas. Hay que evaluar otras opciones.
+
+### Colecciones Particulares vs Colecciones Públicas
+
+Quizá lo que estamos planteando nos lleve a reformular lo que debe ser un **repositorio de publicaciones científicas**. Quizá lo que debemos explorar es un tipo distinto de repositorio. Un repositorio donde un _investigador_ pueda generar y mantener en el tiempo una **Colección Particular** de publicaciones. Su colección de publicaciones, aquellas que componen el **Estado del Arte** particular sobre el cual sus publicaciones se fundarán.
+
+Pero una vez situados en la posibilidad de que tal repositorio exista, es fácil preguntarnos si no sería una mejor opción, que un repositorios sea trabajado y mentenido por un grupo de investigadores, quienes trabajando colaborativamente mantienen la estructura para beneficio de todos. Y si vamos aún más lejos, quizá lo que debemos plantearnos en la posibilidad de que estas estructuras sean públicas, es decir que cualquiera pueda utilizarlas para fundar sus publicaciones.
+
+### Ciclo de Vida de una Publicación
+
+La construcción de un **Estado del Arte** es, si usamos como contexto el ciclo de vida de una publicación, el inicio del ciclo. Para poder escribir acerca de algo o diseñar un proyecto científico lo primero que debemos saber es lo que se sabe al respecto.
+
+Esta precision es importante, pues las herramientas con las que cuente este repositorio deben ser las que facilitan en mayor medida, la participación del repositorio en la construcción de la publicación.
+
+Si pensamos que los **Estado del Arte** serán estructuras que mejorarán en el tiempo, y que las publicaciones que un investigador realice se fundarán en dicha única estructura, una pregunta importante es: ¿como puedo **marcar** las publicaciones que contenía mi _estado del arte_ al momento de _escribir_ la publicación? Esta es una posibilidad imposible de lograr hoy sin un trabajo feroz, para un repositorio de este tipo esta es una tarea fácil de implementar.
+
+Todo lo anterior se resume en un punto muy relevante: Si contruimos un repositorio de "Estados del Arte", en este repositorio podremos además definir **publicaciones en construcción**, en las que podremos almacenar información proveniente de "Estado del Arte" sobre el cual se está trabajando. Es decir, nuestro repositorio tiene dos tipos de publicaciones.
+
+Siguiendo con el ciclo de vida. Si ya contamos con una **publicación en construcción**, podremos complementar esta estructura con información relativa a los **Datos** de la publicación. Estructura que debe contener las colecciones de muestras que se utilizaran, los datos generados, los test aplicados, las representaciones, incluso las conclusiones.
+
+En un último paso del ciclo, el repositorio podrá contar con el documento final de la publicación, una vez concluido. Al que se le podra agregar la información propia de la formalización de su publicación: DOI, revista, etc. El repositorio será entonces una plataforma de apoyo a todo el ciclo de creación de una publicación.
+
+Esto en términos generales es el proyecto que realizaremos
