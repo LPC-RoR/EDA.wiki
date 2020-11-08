@@ -1,4 +1,5 @@
 _(puede que los términos usados en algunas identidades deban ser corregidos)_
+
 Los modelos presentados son una simplificación del modelo ER (entidad-relación), los criterios utilizados para modelar se explican en el siguiente link: [Modelos](https://github.com/LPC-RoR/EDA/wiki/Modelamiento-tablas)
 
 ## Repositorio de publicaciones científicas
