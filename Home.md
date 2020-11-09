@@ -12,4 +12,14 @@ Este primer ejercicio de análisis (_antes fue nuestro home_) quedo registrado e
 
 Finalmente decidimos integrar todo en un mismo proyecto que cubriera TODO el ciclo de vida de una publicación. La razón de esto es simple, al momento de analizar cada repositorio por separado nos dimos cuenta que cada uno de ellos depende funcionalmente de forma importante de los otros dos.
 
+### Caracterización del problema
 
+Hemos comenzado a documentar los problemas que nos parecen relevantes de abordar en el desarrollo para poder planificar adecuadamente su construcción. Tenemos un documento que cumple ese propósito llamado [Caracterización del problema](https://github.com/LPC-RoR/EDA/wiki/Caracterizaci%C3%B3n-del-Problema).
+
+### Clasificación de publicaciones
+
+Ya centrados en la tarea de construir un repositorio de **estados del arte** realizamos un primer ejercicio de clasificación de publicaciones con 5 publicaciones. Esto nos permitió modelar el contexto semántico en el cual se clasificarían y estimar el grado de dificultad que la tarea tendrá para nuestro desarrollo.
+
+Con el fin de poder explorar alternativas al clásico buscador de índice invertido, modelamos remplazándolo por una estructura de datos que simula un contexto semántico. La viabilidad de esta solución se verá puesta a prueba y nos permitirá decidir por una u otra opción o quizá por una estructura mixta.
+
+Una parte de este primer ejercicio esta en el siguiente documento: 
