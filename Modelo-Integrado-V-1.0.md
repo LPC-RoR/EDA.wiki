@@ -10,6 +10,16 @@ Para el análisis funcional de la plataforma usaremos como primera referencia el
 
 ![Ciclo](https://github.com/LPC-RoR/EDA/blob/main/Ciclo.jpeg)
 
+En él podemos ver que la primera etapa del ciclo es la construcción del **Estado del Arte**, proceso que no necesariamente concluye al momento de comenzar a **fundamentar la publicación en la que trabajamos**, incluso se puede seguir trabajando en el mientras se **procesan las datos** de la publicación. Una vez hayan concluido estos tres procesos, antes de comenzar con la redacción de la publicación, se da por cerrado y se establece la **fecha EDA** la cual nos permitirá reconstruir en el tiempo, cuáles publicaciones contenía nuestro _estado del arte_ al momento de redactar la publicación.
+
+Nuestros plan de desarrollo es entonces: 
+* Construir una aplicación para construir Estados del Arte
+* Haremos que nos permita formalizar la publicación en la cual estamos trabajando y fundamentarla a partir de nuestro Estado del Arte 
+* Registrar todo el proceso en torno a los datos
+* Cerrar la preparación (establecer la fecha EDA)
+* Cargar una copia de la publicación
+* Cargar los detalles de la publicación (en la revista) y marcarla como **publicada**
+
 <table>
 <thead>
   <tr>
