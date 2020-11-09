@@ -8,4 +8,8 @@ En un primer levantamiento del problema, concluimos que el problema en general c
 1. Repositorio de Datos. Como un complemento necesario del primero.
 1. Repositorio de Estados del Arte. Una necesidad antes no comprendida.
 
-Este primer ejercicio de análisis quedo registrado en nuestro documento 
+Este primer ejercicio de análisis (_antes fue nuestro home_) quedo registrado en nuestro documento [Modelamiento Preliminar](https://github.com/LPC-RoR/EDA/wiki/Modelamiento-Preliminar).
+
+Finalmente decidimos integrar todo en un mismo proyecto que cubriera TODO el ciclo de vida de una publicación. La razón de esto es simple, al momento de analizar cada repositorio por separado nos dimos cuenta que cada uno de ellos depende funcionalmente de forma importante de los otros dos.
+
+
