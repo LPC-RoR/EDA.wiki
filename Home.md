@@ -30,4 +30,8 @@ Una parte de este primer ejercicio esta en el documento [Clasificación de Publi
 
 ### Modelo Integrado
 
-Todo este trabajo nos permitió la elaboración de un primer modelo integrado, que en un sólo repositorio gestiona lo que antes se planteo como tres repositorios independientes. Producto del trabajo que se realizó para integrar los tres repositorios los modelos cambiaron un poco de los presentados originalmente. Este modelo es presentado en el documento 
+Todo este trabajo nos permitió la elaboración de un primer modelo integrado, que en un sólo repositorio gestiona lo que antes se planteo como tres repositorios independientes. Producto del trabajo que se realizó para integrar los tres repositorios los modelos cambiaron un poco de los presentados originalmente. Este modelo es presentado en el documento [Modelo Integrado V 1.0](https://github.com/LPC-RoR/EDA/wiki/Modelo-Integrado-V-1.0)
+
+### Desarrollo de la aplicación
+
+El modelo anterior se utilizó para comenzar el desarrollo de la aplicación según un proyecto que por ahora son sólo hitos generales. Y es que dado que se trata de un proyecto de características especiales, es necesario poner los pies sobre el suelo y evaluar que tecnologías tendremos disponibles para abordar el problema.
