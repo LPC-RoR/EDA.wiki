@@ -1,6 +1,6 @@
-Este modelo _preliminar_ pone el foco en los datos necesarios para la _carga y clasificación de publicaciones_. NO considera:
+Esta primera versión del _modelo integrado_ pone el foco en los datos necesarios para la _carga y clasificación de publicaciones_. NO considera:
 
-* Un modelo de `usuario`. La pregunta principal en este punto es definir qué información será privada de un usuario y cual pública. En la tabla de abajo en la columna `usuario` se encuentra una primera aproximación. Básicamente se establece una diferencia obvia entre una publicación _en preparación_ de una publicación _ya publicada_. En esta revisión entra en juego el concepto de _equipo de trabajo_: entendiendo que si el trabajo es realizado por un equipo de personas más información se puede compartir sin riesgo de deterioro de los datos.
+* Un modelo de `usuario`. La pregunta principal en este punto es definir qué información será privada de un usuario y cual pública. En la tabla de abajo en la columna `usuario` se encuentra una primera aproximación. Básicamente se establece una diferencia obvia entre una publicación _en preparación_ de una publicación _ya publicada_. En esta revisión entra en juego el concepto de _equipo de trabajo_: entendiendo que si el trabajo es realizado por un equipo de personas, más información se puede compartir sin riesgo de deterioro de los datos.
 
 * Un modelo colaborativo. Básicamente diseñar un ambiente de usuarios distribuido y herramientas para el trabajo colaborativo.
 
