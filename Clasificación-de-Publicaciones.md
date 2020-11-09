@@ -1,4 +1,4 @@
-Con el propósito de fundamentar la elección de la estructura de Clasificación de papers, realizamos un ejercicio con 5 publicaciones:
+Con el propósito de fundamentar la elección de la estructura de Clasificación de publicaciones, realizamos un ejercicio con 5 publicaciones:
 
 1. _A comparison of arthropod abundance and arthropod mediated predation services in urban green spaces_
 1. _A comparison of bee communities of Chicago green roofs, parks and prairies_
