@@ -6,6 +6,10 @@ Esta primera versión del _modelo integrado_ pone el foco en los datos necesario
 
 ![Modelo Integrado](https://github.com/LPC-RoR/EDA/blob/main/Modelo%20Integrado.jpeg)
 
+Para el análisis funcional de la plataforma usaremos como primera referencia el ciclo de vida la publicación:
+
+![Ciclo](https://github.com/LPC-RoR/EDA/blob/main/Ciclo.jpeg)
+
 <table>
 <thead>
   <tr>
