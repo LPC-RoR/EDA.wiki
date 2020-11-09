@@ -20,8 +20,6 @@ Hemos comenzado a documentar los problemas que nos parecen relevantes de abordar
 
 Ya centrados en la tarea de construir un repositorio de **estados del arte** realizamos un primer ejercicio de clasificación de publicaciones con 5 publicaciones. Esto nos permitió modelar el contexto semántico en el cual se clasificarían y estimar el grado de dificultad que la tarea tendrá para nuestro desarrollo.
 
-### Clasificación de Publicaciones
-
 Con el fin de poder explorar alternativas al clásico buscador de índice invertido, modelamos remplazándolo por una estructura de datos que simula un contexto semántico. La viabilidad de esta solución se verá puesta a prueba y nos permitirá decidir por una u otra opción o quizá por una estructura mixta.
 
 Una parte de este primer ejercicio esta en el documento [Clasificación de Publicaciones](https://github.com/LPC-RoR/EDA/wiki/Clasificaci%C3%B3n-de-Publicaciones).
