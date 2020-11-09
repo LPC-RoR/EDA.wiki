@@ -1,3 +1,5 @@
+_(para una explicación simple de la forma en que modelamos, visite [Modelamiento de Tablas](https://github.com/LPC-RoR/EDA/wiki/Modelamiento-tablas) )_
+
 Esta primera versión del _modelo integrado_ pone el foco en los datos necesarios para la _carga y clasificación de publicaciones_. NO considera:
 
 * Un modelo de `usuario`. La pregunta principal en este punto es definir qué información será privada de un usuario y cual pública. En la tabla de abajo en la columna `usuario` se encuentra una primera aproximación. Básicamente se establece una diferencia obvia entre una publicación _en preparación_ de una publicación _ya publicada_. En esta revisión entra en juego el concepto de _equipo de trabajo_: entendiendo que si el trabajo es realizado por un equipo de personas, más información se puede compartir sin riesgo de deterioro de los datos.
@@ -10,7 +12,7 @@ Para el análisis funcional de la plataforma usaremos como primera referencia el
 
 ![Ciclo](https://github.com/LPC-RoR/EDA/blob/main/Ciclo.jpeg)
 
-En él podemos ver que la primera etapa del ciclo es la construcción del **Estado del Arte**, proceso que no necesariamente concluye al momento de comenzar a **fundamentar la publicación en la que trabajamos**, incluso se puede seguir trabajando en el mientras se **procesan las datos** de la publicación. Una vez hayan concluido estos tres procesos, antes de comenzar con la redacción de la publicación, se da por cerrado y se establece la **fecha EDA** la cual nos permitirá reconstruir en el tiempo, cuáles publicaciones contenía nuestro _estado del arte_ al momento de redactar la publicación.
+En él podemos ver que la primera etapa del ciclo es la construcción del **Estado del Arte**, proceso que no necesariamente concluye al momento de comenzar a **fundamentar la publicación en la que trabajamos**, incluso se puede seguir trabajando en él mientras se **procesan las datos** de la publicación. Una vez hayan concluido estos tres procesos, antes de comenzar con la redacción de la publicación, se da por cerrado y se establece la **fecha EDA** la cual nos permitirá reconstruir en el tiempo, cuáles publicaciones contenía nuestro _estado del arte_ al momento de redactar la publicación.
 
 Nuestros plan de desarrollo es entonces: 
 * Construir una aplicación para construir Estados del Arte
