@@ -13,7 +13,11 @@ Modelo:
 
 ### Relación de agregación
 
-La primera observación obvia desde el modelo es la necesidad de establecer en él niveles de agregación por ejemplo: partiendo de un **arthropod** podemos acceder a **bee** y **bumblebee** que son dos tipos de ellos. O por ejemplo los niveles de agregación **urban areas** -> **urban green spaces** -> **gardens**. Nuestra aplicación debe poder construir estos niveles de agregación en la medida que se realiza el trabajo de clasificación.
+La primera observación obvia desde el modelo es la necesidad de establecer en él niveles de agregación de información por ejemplo: partiendo de un **arthropod** podemos acceder a **bee** y **bumblebee** que son dos tipos de ellos. O por ejemplo los niveles de agregación **urban areas** -> **urban green spaces** -> **gardens**. Nuestra aplicación debe poder construir estos niveles de agregación en la medida que se realiza el trabajo de clasificación.
+
+Esta es una diferencia significativa respecto al manejo de información de información de un _buscador de índice invertido_. En un buscador clásico los términos indexados no guardan relación entre sí. Pero ¿por qué esto aporta valor a la estructura?
+
+Se trata de construir con estas relaciones de agregación, grupos de conceptos que pueden ser vistos como _grupos de proximidad semántica_. Estos grupos nos dan acceso a publicaciones cercanas semánticamente sin que para ello medie un proceso de indexación/búsqueda.
 
 ### aspectos distinguibles
 
