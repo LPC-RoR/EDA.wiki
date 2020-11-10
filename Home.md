@@ -2,7 +2,7 @@
 
 > EDA : Estado Del Arte, es el nombre que se le dio al proyecto porque la primera versión se hacía cargo sólo de esta parte del problema, quizá en algún minuto sea rebautizado.
 
-En un primer levantamiento del problema, concluimos que el problema en general contaba con tres contextos funcionales con propósitos específicos:
+En nuestra primera revisión, concluimos que el problema en general contaba con tres contextos funcionales con propósitos específicos:
 
 1. Repositorio de Publicaciones (_en el sentido tradicional_)
 1. Repositorio de Datos. Como un complemento necesario del primero.
