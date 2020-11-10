@@ -53,3 +53,12 @@ Todo lo anterior es público, y está compuesto por información de las publicac
 1. Las frases categorizadas en el proceso del punto anterior podrán ser evaluadas por el investigador por su relevancia. por ejemplo, {fuerte, confusa, débil}, habrá que definir el criterio. La tecnología actual, específicamente SHA1 permite que frases citadas en carpetas distintas, propiedad de distintos investigadores puedan mostrar su calificación acumulada.
 1. El punto de contacto del investigador con la estructura que subyace no es entonces una entidad "Estado del Arte" que le pertenece, sino simplemente, su publicación en construcción. En el tiempo, un investigador podrá ver a través de sus publicaciones los correspondientes estados del arte asociados a ellas. 
 1. El manejo de la temporalidad de la estructura es un tema interesante, sobre todo considerando el trabajo colaborativo sobre ella. Este punto está lleno de posibilidades por explorar, por ejemplo: ¿podrá está plataforma entregarme una línea de tiempo de un contexto semántico en particular cuyos hitos sean las frases calificadas como "fuertes" que vayan apareciendo (novedades) en el tiempo?
+
+### Manejo de la temporalidad
+
+En una estructura que evoluciona en el tiempo, el manejo de la temporalidad en relevante. Algunos puntos que se deben garantizar son:
+
+1. Cada **concepto** y **frase** incorporados a la estructura queda marcada con el día y hora de su inclusión. De esta forma, al ingresar a una publicación antigua, podré mirando a través de ella, ver el que era el estado del arte cuando se escribió. Obviamente esto será posible sólo para publicación que se trabajaron sobre la plataforma.
+1. Como la clasificación se realiza con palabras/frases textuales sacadas de la publicación, no hay posibilidad de **modificar**
+1. En el caso de que una frase aparezca en distintas publicaciones como _aporte_, es decir no es referencia a otra publicación, será importante que las frases se ordenen según la fecha de publicación para distinguir su primera aparición registrable hasta el minuto.
+1. SOLO se podrá borrar una frase, si la borra quien la creo y si no es referenciada por alguien y no ha sido calificada por otro investigador. Si en el tiempo su uso se vuelve obsoleto por alguna razón se podrá marcar para que se considere en esa categoría. Hay que ver cuando y por qué razones esto podría ser necesario.
