@@ -59,6 +59,6 @@ Todo lo anterior es público, y está compuesto por información de las publicac
 En una estructura que evoluciona en el tiempo, el manejo de la temporalidad en relevante. Algunos puntos que se deben garantizar son:
 
 1. Cada **concepto** y **frase** incorporados a la estructura queda marcada con el día y hora de su inclusión. De esta forma, al ingresar a una publicación antigua, podré mirando a través de ella, ver el que era el estado del arte cuando se escribió. Obviamente esto será posible sólo para publicación que se trabajaron sobre la plataforma.
-1. Como la clasificación se realiza con palabras/frases textuales sacadas de la publicación, no hay posibilidad de **modificar**
+1. Como la clasificación se realiza con palabras/frases textuales sacadas de la publicación, no hay necesidad de **modificar**
 1. En el caso de que una frase aparezca en distintas publicaciones como _aporte_, es decir no es referencia a otra publicación, será importante que las frases se ordenen según la fecha de publicación para distinguir su primera aparición registrable hasta el minuto.
 1. SOLO se podrá borrar una frase, si la borra quien la creo y si no es referenciada por alguien y no ha sido calificada por otro investigador. Si en el tiempo su uso se vuelve obsoleto por alguna razón se podrá marcar para que se considere en esa categoría. Hay que ver cuando y por qué razones esto podría ser necesario.
