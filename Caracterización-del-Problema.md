@@ -33,7 +33,7 @@ Todas estas complicaciones nos hacen pensar que "quizá" un buscador de índice 
 
 ### Colecciones Particulares vs Colecciones Públicas
 
-Quizá lo que estamos planteando nos lleve a reformular lo que debe ser un **repositorio de publicaciones científicas**. Quizá tan solo debemos explorar es un segundo tipo de repositorio. Uno donde un _investigador_ pueda generar y mantener en el tiempo una **Colección Particular** (propia) de publicaciones. Su colección de publicaciones, aquellas que componen el **Estado del Arte** particular sobre el cual sus publicaciones se fundarán.
+Quizá lo que estamos planteando nos lleve a reformular lo que debe ser un **repositorio de publicaciones científicas**. Quizá tan solo debemos explorar un segundo tipo de repositorio. Uno donde un _investigador_ pueda generar y mantener en el tiempo una **Colección Particular** (propia) de publicaciones. Su colección de publicaciones, aquellas que componen el **Estado del Arte** particular sobre el cual sus publicaciones se fundarán.
 
 Pero una vez situados en la posibilidad de que tal repositorio exista, es fácil preguntarnos si no sería una mejor opción que dicho repositorio sea trabajado y mantenido por un **grupo de investigadores**, quienes trabajando colaborativamente mantienen la estructura para beneficio de todos. Y si vamos aún más lejos, quizá lo que debemos plantearnos en la posibilidad de que estas estructuras sean abiertas y públicas, es decir que cualquiera pueda colaborar en su construcción y pueda también utilizarlas para fundar sus publicaciones.
 
