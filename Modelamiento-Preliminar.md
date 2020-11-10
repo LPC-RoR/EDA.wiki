@@ -15,7 +15,7 @@ Los repositorios actuales además de cubrir esta información y de permitir subi
 Los aspectos que no están cubiertos en este modelo son:
 
 * Los **datos** de la publicación. Responsabilidad que al parecer se le asigna a la institución a la que pertenece el investigador.
-* La construcción **Estado del Arte**, en este esquema pareciera no tener importancia pero es un tema que tiene un impacto feroz en la productividad
+* La construcción del **Estado del Arte** en este esquema pareciera no tener importancia pero, es un tema que tiene un impacto feroz en la productividad
 * Trabajo colaborativo. 
 
 ## Los Datos 
