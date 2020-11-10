@@ -10,7 +10,7 @@ Si imaginamos el Modelo de Datos de una base de datos que contienen todas las pu
 
 En este modelo las **Instituciones** habilitadas para generar identificadores _DOI_, realizan una especie de **registro** al asignarle un identificador **doi** a la **publicación**. Esta relación más la relación de **autoría**, en la cual la **publicación** se relaciona con uno o más **investigadores** que se identifican de manera única con su identificador _ORCID_, determinan las relaciones que definen el _origen_ de la _publicación_.
 
-Los repositorios actuales además de cubrir esta información y de permitir subir la publicación obviamente, almacenan información de las **consultas** a la _publicación_ y las **citas** que lo referencian. Información relevante para dimensionar el impacto de la publicación.
+Los repositorios actuales además de cubrir esta información y de permitir subir la publicación obviamente, almacenan información de las **consultas** a la _publicación_ y las **citas** que la referencian. Información relevante para dimensionar el impacto de la publicación.
 
 Los aspectos que no están cubiertos en este modelo son:
 
