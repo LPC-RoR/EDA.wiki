@@ -8,3 +8,5 @@
 > "Chloe C. Bellamy a, , Alexander P.N. van der Jagt a , Shelley Barbour a , Mike Smith b , Darren Moseley a"
 
 > "Gemma Foster 1 & James Bennett 2 & Tim Sparks 3"
+
+![Automata Detalle Autores](https://github.com/LPC-RoR/EDA/blob/main/Automata%20Detalle%20Autores.jpeg)
