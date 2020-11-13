@@ -7,7 +7,7 @@ articles = file_data.split('@article')
 a=ApplicationController::helpers.articulo_bib(articles[1])
 ```
 
-> Campos bib
+> Campos captura
 
 <table>
 <thead>
