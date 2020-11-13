@@ -39,12 +39,12 @@ a=ApplicationController::helpers.articulo_bib(articles[1])
  <tr><td>"Funding-Text"</td><td>funding_text</td><td>no</td><td>no</td></tr>
  <tr><td>"Number-of-Cited-References"</td><td>number_of_cited_references</td><td>no</td><td>no</td></tr>
  <tr><td>"Times-Cited"</td><td>times_cited</td><td>no</td><td>no</td></tr>
- <tr><td>"Usage-Count-Last-180-days"</td><td>usage_count_last-180-days</td><td>no</td><td>si</td></tr>
- <tr><td>"Usage-Count-Since-2013"</td><td>usage_count_since_2013</td><td>no</td><td>si</td></tr>
- <tr><td>"Journal-ISO"</td><td>journal_iso</td><td>no</td><td>si</td></tr>
- <tr><td>"Doc-Delivery-Number"</td><td>doc_delivery_number</td><td>no</td><td>si</td></tr>
- <tr><td>"Unique-ID"</td><td>unique_id</td><td>si</td><td>si</td></tr>
- <tr><td>"DA"</td><td>da</td><td>configurable</td><td>si</td></tr>
+ <tr><td>"Usage-Count-Last-180-days"</td><td>usage_count_last-180-days</td><td>no</td><td>no</td></tr>
+ <tr><td>"Usage-Count-Since-2013"</td><td>usage_count_since_2013</td><td>no</td><td>no</td></tr>
+ <tr><td>"Journal-ISO"</td><td>journal_iso</td><td>no</td><td>no</td></tr>
+ <tr><td>"Doc-Delivery-Number"</td><td>doc_delivery_number</td><td>no</td><td>no</td></tr>
+ <tr><td>"Unique-ID"</td><td>unique_id</td><td>si</td><td>no</td></tr>
+ <tr><td>"DA"</td><td>da</td><td>configurable</td><td>no</td></tr>
 </tbody>
 </table>
 
