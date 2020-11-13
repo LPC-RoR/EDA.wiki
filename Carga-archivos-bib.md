@@ -50,7 +50,7 @@ a=ApplicationController::helpers.articulo_bib(articles[1])
 
 > Scaffold
 ```
-$ rails g migration addBidToPublicacion author title:index journal year volume month abstract:text publisher address type language affiliation doi:index article-Number issn eissn keywords keywords_plus research_areas web_of_science_categories author_email unique_id:index da
+$ rails g migration addBidToPublicacion author title:index journal year volume month abstract:text publisher address type language affiliation doi:index article_number issn eissn keywords keywords_plus research_areas web_of_science_categories author_email unique_id:index da
 ```
 
 > Autómata
