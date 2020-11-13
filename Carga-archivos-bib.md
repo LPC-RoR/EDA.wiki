@@ -48,6 +48,11 @@ a=ApplicationController::helpers.articulo_bib(articles[1])
 </tbody>
 </table>
 
+> Scaffold
+```
+$ rails g migration addBidToPublicacion author title journal year volume month abstract:text publisher address type language affiliation doi article-Number issn eissn keywords keywords_plus research_areas web_of_science_categories author_email funding_acknowledgement funding_text number_of_cited_references times_cited usage_count_last_180_days usage_count_since_2013 journal_iso doc_delivery_number unique_id da
+```
+
 > Autómata
 
 ![Automata](https://github.com/LPC-RoR/EDA/blob/main/bib.jpeg)
