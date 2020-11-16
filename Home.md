@@ -15,7 +15,7 @@ Nuestra primera aproximación al problema fue darnos cuenta de que en realidad s
 1. **Repositorio de Datos**. Es un requerimiento escuchado de alguien que trabaja en la academia. Se trata de un repositorio especializado en contener los **datos** de una publicación en particular (_al parecer por separado_). Sería una exigencia pronta a establecerse como un estándar.
 1. **Repositorio de Estados del Arte**. Este es con toda seguridad el problema más importante: al preguntar por el uso que se les da a los dos puntos anteriores llegamos la necesidad de elaborar "estados del arte". El equivalente a decir "cuanto se sabe hasta la fecha" de un tema en particular.
 
-Este primer ejercicio de análisis (_antes fue nuestro home_) quedó registrado en nuestro documento [Modelamiento Preliminar](https://github.com/LPC-RoR/EDA/wiki/Modelamiento-Preliminar).
+Este primer ejercicio de análisis quedó registrado en nuestro documento [Modelamiento Preliminar](https://github.com/LPC-RoR/EDA/wiki/Modelamiento-Preliminar).
 
 Al finalizar esta etapa decidimos unir los tres requerimientos en un sólo modelo, este fue el primer paso hacia nuestra plataforma.
 
