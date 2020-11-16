@@ -29,7 +29,7 @@ En este punto hay una anomalía que nos inquietaba mucho. El juicio de que un re
 
 > Repositorio de Datos
 
-Se trata de un problema interesante, desde nuestra primera aproximación lo abordamos como una plataforma que posibilitara su uso colaborativo durante la preparación de la publicación.
+Se trata de un problema interesante, desde nuestra primera aproximación lo abordamos como una plataforma que posibilitara su uso colaborativo durante la preparación de la publicación. Se trata de un modelo que cubre todo el ciclo de vida de los datos, desde el manejo de los conjuntos de muestras iniciales, la caracterización de los procedimientos de medida/evaluación y de los test estadísticos aplicados, y en el final del ciclo, el registro de los datos obtenidos, y el almacenamiento de gráficos y las conclusiones.
 
 > Repositorio de Estados del Arte
 
