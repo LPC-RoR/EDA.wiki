@@ -37,7 +37,7 @@ Este ha sido sin duda el gran desafío del proyecto. En esta primera versión in
 
 Para construir la aplicación en esta etapa modelamos la relación entre la publicación y la malla conceptual que la contextualiza: [Clasificación de Publicaciones](https://github.com/LPC-RoR/EDA/wiki/Clasificaci%C3%B3n-de-Publicaciones).
 
-El modelo de datos utilizado en esta primera implementación es: [Modelo Integrado V 1.0](https://github.com/LPC-RoR/EDA/wiki/Modelo-Integrado-V-1.0)
+El modelo de datos utilizado en esta primera implementación y nuestro primer modelo del ciclo de vida de una publicación esta en: [Modelo Integrado V 1.0](https://github.com/LPC-RoR/EDA/wiki/Modelo-Integrado-V-1.0)
 
 ### Caracterización del problema
 
