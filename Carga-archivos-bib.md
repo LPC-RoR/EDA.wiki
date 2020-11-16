@@ -1,3 +1,7 @@
+### Carga de Archivos `.bib`
+
+Implementamos el proceso de archivos `.bib`, específicamente los entregados por el repositorio _Web Of Science_.
+
 > Carga de Archivo
 ```
 archivos=Dir.glob("/home/hugo/eda/app/assets/cargas/**/*")
