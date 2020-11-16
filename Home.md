@@ -12,7 +12,7 @@
 Nuestra primera aproximación al problema fue darnos cuenta de que en realidad se trataba de tres problemas. Tres contextos funcionales.
 
 1. **Repositorio de Publicaciones** (_en el sentido tradicional_). Este punto solo cubre la necesidad de _disponibilizar_ las publicaciones científicas. La típica estructura _repositorio-buscador_.
-1. **Repositorio de Datos**. Se trata de un requerimiento escuchado de alguien que trabaja en la academia. Se trata de un repositorio especializado en contener los **datos** de una publicación en particular (_al parecer por separado_). Sería una exigencia pronta a establecerse como un estándar.
+1. **Repositorio de Datos**. Es un requerimiento escuchado de alguien que trabaja en la academia. Se trata de un repositorio especializado en contener los **datos** de una publicación en particular (_al parecer por separado_). Sería una exigencia pronta a establecerse como un estándar.
 1. **Repositorio de Estados del Arte**. Este es con toda seguridad el problema más importante: al preguntar por el uso que se les da a los dos puntos anteriores llegamos la necesidad de elaborar "estados del arte". El equivalente a decir "cuanto se sabe hasta la fecha" de un tema en particular.
 
 Este primer ejercicio de análisis (_antes fue nuestro home_) quedó registrado en nuestro documento [Modelamiento Preliminar](https://github.com/LPC-RoR/EDA/wiki/Modelamiento-Preliminar).
