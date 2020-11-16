@@ -6,7 +6,7 @@ Tomaremos como ejemplo un archivo `.bib` que contienen 484 articulos.
 
 1. Estas 484 publicaciones se referencian a traves de 6.429 relaciones con keywords (*) (13,8 keywords por publicación), para lo cual usan 3.209 keywords. Es decir cada keyword se relaciona con aproximadamente 2 publicaciones en promedio.
 
-Nos referimos a las keywords que aporta el investigador. Claramente si el buscador no _indexara el título y el abstract por su cuenta no habría sido posible obtener estas 484 publicaciones a partir de un conjunto de keywords del tamaño usual (menos de 10 keywords). Esto quiere decir que el investigador, al aportar keywords lo que hace generalmente es _empeorar la posibilidad de encontrar su publicacion_.
+Nos referimos a las keywords que aporta el investigador. Claramente si el buscador no _indexara el título y el abstract por su cuenta no habría sido posible obtener estas 484 publicaciones a partir de un conjunto de keywords del tamaño usual_ (menos de 10 keywords). Esto quiere decir que el investigador, al aportar keywords lo que hace generalmente es _empeorar la posibilidad de encontrar su publicacion_.
 
 Pero ¿Por qué las keyword que aporta el proceso de indexación del buscador son más eficases? Los errores más comunes a la hora de definir las keywords son los siguientes:
 
