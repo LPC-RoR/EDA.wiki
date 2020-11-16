@@ -45,4 +45,4 @@ La conclusión más valiosa de nuestro primer modelo es haber podido mirar desde
 
 ### Caracterización del problema
 
-Hemos comenzado a documentar los problemas que nos parecen relevantes de abordar en el desarrollo para poder planificar adecuadamente su construcción. Tenemos un documento que cumple ese propósito llamado [Caracterización del problema](https://github.com/LPC-RoR/EDA/wiki/Caracterizaci%C3%B3n-del-Problema).
+Contamos con un documento que contiene las consideraciones que consideramos importantes para fundar nuestro desarrollo de la aplicación: [Caracterización del problema](https://github.com/LPC-RoR/EDA/wiki/Caracterizaci%C3%B3n-del-Problema).
