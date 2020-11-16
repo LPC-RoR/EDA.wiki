@@ -19,26 +19,26 @@ Este primer ejercicio de análisis (_antes fue nuestro home_) quedó registrado 
 
 Al finalizar esta etapa decidimos unir los tres requerimientos en un sólo modelo, este fue el primer paso hacia nuestra plataforma.
 
+### Primer modelo integrado
+
+Nuestro primer modelo integrado requería una visión de la funcionalidad que proveería. Nuestras definiciones preliminares fueron las siguientes:
+
+> Repositorio de publicaciones
+
+En este punto hay una anomalía que nos inquietaba mucho. El juicio de que un repositorio dotado de un buscador de índice invertido tradicional (_tipo google_) **garantiza** el acceso a volúmenes grandes de información no se condice con la realidad. En primer lugar _no existen garantías de que se está alcanzando TODO lo buscado_, no importa cuan grande sea el puñado de _keywords_ utilizadas para ello, ni la calidad de las mismas. Además, una comunidad científica con muy malas prácticas a la hora de _etiquetar sus publicaciones con keywords_ sólo empeora esta situación.
+
+> Repositorio de Datos
+
+Se trata de un problema interesante, desde nuestra primera aproximación lo abordamos como una plataforma que posibilitara su uso colaborativo durante la preparación de la publicación.
+
+> Repositorio de Estados del Arte
+
+Este ha sido sin duda el gran desafío del proyecto. En esta primera versión integrada decidimos implementarla sin buscador, más precisamente decidimos **visibilizar el buscador**. Modelamos una malla conceptual sobre la cual descansan las publicaciones. Nuestra idea era visibilizar la _cercanía semántica entre las publicaciones_ y valernos de ella para acceder de forma natural al conjunto de publicaciones necesarias para fundar nuestro estado del arte. Construimos la aplicación e hicimos pruebas. Pero nuestra intuición era cierta. Esta malla conceptual permite el acceso (_como el buscador que remplaza_) pero, a la vez pone una nube difusa de conceptos difícil de manejar donde el concepto de proximidad es relativo y donde no existen garantías sobre la totalidad del acceso, es decir reproducimos lo que antes nos proporcionaba el buscador, sólo que ahora contamos con datos que nos permiten ver cómo es que esto ocurre.
+
+Para construir la aplicación en esta etapa modelamos la relación entre la publicación y la malla conceptual que la contextualiza: [Clasificación de Publicaciones](https://github.com/LPC-RoR/EDA/wiki/Clasificaci%C3%B3n-de-Publicaciones).
+
+El modelo de datos utilizado en esta primera implementación es: [Modelo Integrado V 1.0](https://github.com/LPC-RoR/EDA/wiki/Modelo-Integrado-V-1.0)
+
 ### Caracterización del problema
 
 Hemos comenzado a documentar los problemas que nos parecen relevantes de abordar en el desarrollo para poder planificar adecuadamente su construcción. Tenemos un documento que cumple ese propósito llamado [Caracterización del problema](https://github.com/LPC-RoR/EDA/wiki/Caracterizaci%C3%B3n-del-Problema).
-
-### Primer modelo integrado
-
-### Clasificación de publicaciones
-
-Ya centrados en la tarea de construir un repositorio de **estados del arte** realizamos un primer ejercicio de clasificación de publicaciones con 5 publicaciones. Esto nos permitió modelar el contexto semántico en el cual se clasificarían y estimar el grado de dificultad que la tarea tendrá para nuestro desarrollo.
-
-Con el fin de poder explorar alternativas al clásico buscador de índice invertido, modelamos remplazándolo por una estructura de datos que simula un contexto semántico. La viabilidad de esta solución se verá puesta a prueba y nos permitirá decidir por una u otra opción o quizá por una estructura mixta.
-
-Una parte de este primer ejercicio esta en el documento [Clasificación de Publicaciones](https://github.com/LPC-RoR/EDA/wiki/Clasificaci%C3%B3n-de-Publicaciones).
-
-> No incluimos en el documento la clasificación de los _abstract_ de las publicaciones por su complejidad, esperamos pronto agregar un documento con dicha información simplificada.
-
-### Modelo Integrado
-
-Todo este trabajo nos permitió la elaboración de un primer modelo integrado, que en un sólo repositorio gestiona lo que antes se planteo como tres repositorios independientes. Producto del trabajo que se realizó para integrar los tres repositorios los modelos cambiaron un poco de los presentados originalmente. Este modelo es presentado en el documento [Modelo Integrado V 1.0](https://github.com/LPC-RoR/EDA/wiki/Modelo-Integrado-V-1.0)
-
-### Desarrollo de la aplicación
-
-El modelo anterior se utilizó para comenzar el desarrollo de la aplicación según un proyecto que por ahora son sólo hitos generales. Y es que dado que se trata de un proyecto de características especiales, es necesario poner los pies sobre el suelo y evaluar que tecnologías tendremos disponibles para abordar el problema.
