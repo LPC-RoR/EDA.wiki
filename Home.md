@@ -1,20 +1,29 @@
-**EDA** Es un proyecto para la construcción de un repositorio de **publicaciones científicas**. Pero a diferencia de otros repositorios, EDA contempla además una plataforma para gestionar **publicaciones en construcción**. Podríamos entonces decir que EDA administra el ciclo de vida completo de una publicación científica.
+**EDA** Es una plataforma orientada a la gestión de publicaciones científicas. El proyecto nace sólo como un repositorio pero las pruebas iniciales y la constatación de necesidades importante de gestión nos han obligado a profundizar en la plataforma.
 
-> EDA : Estado Del Arte, es el nombre que se le dio al proyecto porque la primera versión se hacía cargo sólo de esta parte del problema, quizá en algún minuto sea rebautizado.
+> EDA : Estado Del Arte, es el nombre que se le dio al proyecto porque la primera versión se hacía cargo sólo de esta parte del problema.
 
-En nuestra primera revisión, concluimos que el problema en general contaba con tres contextos funcionales con propósitos específicos:
+### Historia del proyecto
 
-1. Repositorio de Publicaciones (_en el sentido tradicional_)
-1. Repositorio de Datos. Como un complemento necesario del primero.
-1. Repositorio de Estados del Arte. Una necesidad antes no comprendida.
+1. Modelamiento Preliminar
+1. Primer Modelo Integrado
+1. Segundo Modelo Integrado (En curso)
+
+### Modelo Preliminar
+Nuestra primera aproximación al problema fue darnos cuenta de que en realidad se trataba de tres problemas. Tres contextos funcionales.
+
+1. Repositorio de Publicaciones (_en el sentido tradicional_). Este punto solo cubre la necesidad de _disponibilizar_ las publicaciones científicas. La típica estructura _repositorio-buscador_.
+1. Repositorio de Datos. Se trata de un requerimiento escuchado de alguien que trabaja en la academia. Se trata de un repositorio especializado en contener los **datos** de una publicación en particular (_al parecer por separado_). Sería una exigencia pronta a establecerse como un estándar.
+1. Repositorio de Estados del Arte. Este es con toda seguridad el problema más importante: al preguntar por el uso que se les da a los dos puntos anteriores llegamos la necesidad de elaborar "estados del arte". El equivalente a decir "cuanto se sabe hasta la fecha" de un tema en particular.
 
 Este primer ejercicio de análisis (_antes fue nuestro home_) quedó registrado en nuestro documento [Modelamiento Preliminar](https://github.com/LPC-RoR/EDA/wiki/Modelamiento-Preliminar).
 
-Finalmente decidimos integrar todo en un mismo proyecto que cubriera el ciclo de vida completo de una publicación.
+Al finalizar esta etapa decidimos unir los tres requerimientos en un sólo modelo, este fue el primer paso hacia nuestra plataforma.
 
 ### Caracterización del problema
 
 Hemos comenzado a documentar los problemas que nos parecen relevantes de abordar en el desarrollo para poder planificar adecuadamente su construcción. Tenemos un documento que cumple ese propósito llamado [Caracterización del problema](https://github.com/LPC-RoR/EDA/wiki/Caracterizaci%C3%B3n-del-Problema).
+
+### Primer modelo integrado
 
 ### Clasificación de publicaciones
 
