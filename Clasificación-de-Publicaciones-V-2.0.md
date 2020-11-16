@@ -22,9 +22,8 @@ Esta estructura de trabajo nos arroja preguntas importantes:
 1. ¿Qué pasará cuando esta coincidencia ocurra entre distintos usuarios? 
 1. ¿Qué pasa si dos usuarios usan la misma frase para clasificar una misma publicación?
 
-Las respuestas están en el sentido colaborativo de la plataforma:
+Las respuestas están en el sentido colaborativo de la plataforma y pasan por dos definiciones base: 
 
-La respuesta a las preguntas pasa por dos definiciones base: 
 1. Las publicaciones se almacenarán una sola vez. Es decir todas las clasificaciones de una publicación estarán relacionadas con una única instancia de esta.
 1. Los textos de clasificación se almacenaran una sola vez, es decir: cada vez que ocurra alguna de estas coincidencias la o las publicaciones se relacionaran con un mismo texto, con una única instancia de esa frase.
 
@@ -32,9 +31,9 @@ De esta forma, al estar parado en un **texto**, el usuario tendrá acceso a toda
 
 ### Cercanía semántica
 
-Esto nos proporciona características útiles para una redefinición de cercanía semántica de las publicaciones. Se dirá que son cercanas semánticamente si: 
+Esto nos proporciona características útiles para una redefinición de cercanía semántica de dos publicaciones. Se dirá que son cercanas semánticamente si: 
 
-1. Si comparten un texto, que en forma idéntica fue utilizado en ambas para su clasificación.
-1. Si ambas publicaciones comparten una carpeta de clasificación de alguno de los usuarios de la plataforma.
+1. Si comparten un texto, que en forma idéntica fue utilizado en ambas para su clasificación por algún usuario.
+1. Si textos distintos de ambas publicaciones comparten una carpeta de clasificación de alguno de los usuarios de la plataforma.
 
-Esta característica le permitirá a un usuario, al momento de clasificar una publicación que ya ha sido clasificada por alguien, todos los textos usados por todos quienes hayan aportado a su clasificación.
+Estas características le permitirán a un usuario, al momento de clasificar una publicación que ya ha sido clasificada, acceder a todos los textos usados por todos quienes hayan aportado a su clasificación y a las publicaciones disponibles en otras carpetas cercanas semánticamente.
