@@ -39,6 +39,8 @@ Para construir la aplicación en esta etapa modelamos la relación entre la publ
 
 El modelo de datos utilizado en esta primera implementación y nuestro primer modelo del ciclo de vida de una publicación esta en: [Modelo Integrado V 1.0](https://github.com/LPC-RoR/EDA/wiki/Modelo-Integrado-V-1.0)
 
+La conclusión más valiosa de nuestro primer modelo es haber podido mirar desde los datos, qué posibilidades tenemos y cuales no desde un mapa conceptual como el que proporcionan los índices de un buscador. Algo del detalle de este ejercicio y nuestra conclusión en: [Keywords y Buscadores de índice invertido](https://github.com/LPC-RoR/EDA/wiki/Keywords-y-Buscadores-de-Indice-Invertido)
+
 ### Caracterización del problema
 
 Hemos comenzado a documentar los problemas que nos parecen relevantes de abordar en el desarrollo para poder planificar adecuadamente su construcción. Tenemos un documento que cumple ese propósito llamado [Caracterización del problema](https://github.com/LPC-RoR/EDA/wiki/Caracterizaci%C3%B3n-del-Problema).
