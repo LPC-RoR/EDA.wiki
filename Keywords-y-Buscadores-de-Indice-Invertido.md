@@ -8,7 +8,7 @@ Tomaremos como ejemplo un archivo `.bib` que contienen 484 articulos.
 
 Nos referimos a las keywords que aporta el investigador. Claramente si el buscador no _indexara el título y el abstract por su cuenta no habría sido posible obtener estas 484 publicaciones a partir de un conjunto de keywords del tamaño usual_ (menos de 10 keywords). Esto quiere decir que el investigador, al aportar keywords lo que hace generalmente es _empeorar la posibilidad de encontrar su publicacion_.
 
-Pero ¿Por qué las keyword que aporta el proceso de indexación del buscador son más eficases? Los errores más comunes a la hora de definir las keywords son los siguientes:
+Pero ¿Por qué las keyword que aporta el proceso de indexación del buscador son más eficaces? Los errores más comunes a la hora de definir las keywords son los siguientes:
 
 1. Usar conceptos y no palabras, el buscador usa **palabras**, excepcionalmente por motivos de mucho peso utiliza alguna palabra compuesta o un concepto. El uso más común es que los investigadores ponen una lista de **conceptos** relacionados con la publicación.
 1. La mayoría de los conceptos usados como keywords son de un mayor nivel de agregación de información, por ejemplo, temas bajos los cuales podría clasificarse la publicación, es decir, hacen una especie de **clasificacion** de la publicación. No caen en cuenta que al hacerlo están poniendo su publicación en un espacio cada vez más general donde la relevancia de su contenido se disuelve en un mar de publicaciones que cometieron el mismo error. Las palabras clave deben ser específicas, con el nivel de generalidad que la propia publicación le da al tema. El buscador usa SOLO palabras contenidas en la publicación para indexar.
