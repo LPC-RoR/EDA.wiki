@@ -39,13 +39,11 @@ Pero una vez situados en la posibilidad de que estas colecciones existan, es fá
 
 ### Ciclo de Vida de una Publicación
 
-La construcción de un **Estado del Arte** es, si usamos como contexto el ciclo de vida de una publicación, el inicio del ciclo. Para poder escribir acerca de algo o diseñar un proyecto científico lo primero que debemos saber es lo que se sabe al respecto.
-
-Esta observación es importante, pues las herramientas con las que cuente este repositorio deben ser las que facilitan en mayor medida, la participación del repositorio en la construcción de la publicación.
+La construcción de un **Estado del Arte** es, si usamos como contexto el ciclo de vida de una publicación, el inicio del ciclo. Para poder escribir acerca de algo o diseñar un proyecto científico lo primero que debemos determinar es lo que se sabe al respecto.
 
 Si pensamos que los **Estado del Arte** serán estructuras que mejorarán en el tiempo, y que las publicaciones que un investigador realice se fundarán en dicha estructura única, una pregunta importante es: ¿Cómo puedo **marcar** las publicaciones que contenía mi _estado del arte_ al momento de _escribir_ mi publicación? Esto me permitiría evaluar **cuanto ha cambiado el estado del arte entre dos de mis publicaciones sucesivas** Esta es una posibilidad imposible de lograr hoy sin un trabajo feroz, para un repositorio de este tipo esta es una tarea fácil de implementar.
 
-Todo lo anterior se resume en un punto muy relevante: Si construimos un repositorio de "Estados del Arte", en este repositorio podremos además definir **publicaciones en construcción**, en las que podremos almacenar información proveniente de "Estado del Arte" sobre el cual se está trabajando.
+Todo lo anterior se resume en un punto muy relevante: Si construimos un repositorio de "Estados del Arte", en este repositorio podremos además incluir **publicaciones en construcción**, en las que podremos almacenar información proveniente de "Estado del Arte" sobre el cual se está trabajando. **Esta definición es la puerta de entrada a la nueva estructura de acceso a las publicaciones en nuestro segundo modelo integrado.**
 
 Siguiendo con el ciclo de vida. Si ya contamos con una **publicación en construcción**, podremos complementar esta estructura con información relativa a los **Datos** de la publicación. Estructura que debe contener las colecciones de muestras que se utilizaran, los datos generados, los test aplicados, las representaciones, incluso las conclusiones.
 
