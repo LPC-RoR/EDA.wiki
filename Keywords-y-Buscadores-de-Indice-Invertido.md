@@ -6,7 +6,16 @@ Tomaremos como ejemplo un archivo `.bib` que contienen 484 articulos.
 
 1. Estas 484 publicaciones se referencian a traves de 6.429 relaciones con keywords (*) (13,8 keywords por publicación), para lo cual usan 3.209 keywords. Es decir cada keyword se relaciona con aproximadamente 2 publicaciones en promedio.
 
-En el segundo punto nos referimos a las keywords que aporta el investigador. Claramente si el buscador no _indexara el título y el abstract por su cuenta no habría sido posible obtener estas 484 publicaciones a partir de un conjunto de keywords del tamaño usual (menos de 10 keywords). Esto quiere decir que el investigador, al aportar keywords lo que hace generalmente es _empeorar la posibilidad de encontrarla_. Las keywords aportadas por los investigadores lo que hacen es construir una confusa nube de conceptos que dificulta encontrar lo que buscamos.
+Nos referimos a las keywords que aporta el investigador. Claramente si el buscador no _indexara el título y el abstract por su cuenta no habría sido posible obtener estas 484 publicaciones a partir de un conjunto de keywords del tamaño usual (menos de 10 keywords). Esto quiere decir que el investigador, al aportar keywords lo que hace generalmente es _empeorar la posibilidad de encontrar su publicacion_.
 
+Pero ¿Por qué las keyword que aporta el proceso de indexación del buscador son más eficases? Los errores más comunes a la hora de definir las keywords son los siguientes:
+
+1. Usar conceptos y no palabras, el buscador usa **palabras**, excepcionalmente por motivos de mucho peso utiliza alguna palabra compuesta o un concepto. El uso más común es que los investigadores ponen una lista de **conceptos** relacionados con la publicación.
+1. La mayoría de los conceptos usados como keywords son de un mayor nivel de agregación de información, por ejemplo, temas bajos los cuales podría clasificarse la publicación, es decir, hacen una especie de **clasificacion** de la publicación. No caen en cuenta que al hacerlo están poniendo su publicación en un espacio cada vez más general donde la relevancia de su contenido se disuelve en un mar de publicaciones que cometieron el mismo error. Las palabras clave deben ser específicas, con el nivel de generalidad que la propia publicación le da al tema. El buscador usa SOLO palabras contenidas en la publicación para indexar.
+1. El buscador aprende en el tiempo que ciertas palabras aportan mayor relevancia a la busqueda. Esta característica es la que hace que una búsqueda con un conjunto de keywords en el tiempo no arroje en mismo conjunto de resultado. Un investigador nunca podrá saber a la hora de elegir keywords cuáles le darán mayor relevancia en el repositorio que albergará la publicación.
+
+Pero el buscador tampoco llega al estándar buscado. Sus keywords son una nube más pequeña entre el investigador y las publicaciones que necesita, pero una nube al fin y al cabo. El número de conceptos baja a un poco menos de la mitad, pero tener que usar 1.600 conceptos para clasificar 484 documentos está lejos de ser una buena opción. Por lo menos en lo que se refiere a la Construcción de un Estado del Arte. Para dar con una solución que tenga sentido debemos fijarnos en la labor del investigador más que en la forma en que buscamos documentos en internet. Debido al volumen de información disponible es muy poco probable que abandonemos en buscador, pero sí hace sentido buscar una solución mixta.
+
+Este resultado es una noticia
 
 
